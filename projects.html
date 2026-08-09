@@ -29,7 +29,7 @@
     </div>
     <div class="section-inner project-grid">
 
-      <article class="project-card">
+      <article class="project-card" role="button" tabindex="0" aria-haspopup="dialog" aria-label="View details for Evaluating Absolute vs. Relative Abundance in Metagenomic Analysis">
         <div class="project-thumb">
           <img src="assets/images/capstone_thumbnail.jpg" alt="Evaluating Absolute vs. Relative Abundance in Metagenomic Analysis Thumbnail">
         </div>
@@ -43,33 +43,29 @@
             <li class="tag">SHAP</li>
             <li class="tag">Bioinformatics</li>
           </ul>
-          <button type="button" class="project-toggle" aria-haspopup="dialog">
-            <span class="project-toggle-label">Read more</span>
-            <span class="project-toggle-icon" aria-hidden="true">&rarr;</span>
-          </button>
-        </div>
-        <div class="project-modal" aria-hidden="true">
-          <div class="project-modal-panel" role="dialog" aria-modal="true" aria-label="Evaluating Absolute vs. Relative Abundance in Metagenomic Analysis details">
-            <button type="button" class="project-modal-close" aria-label="Close">&times;</button>
-            <div class="project-thumb project-modal-thumb">
-              <img src="assets/images/capstone_visualization.png" alt="Evaluating Absolute vs. Relative Abundance in Metagenomic Analysis">
-            </div>
-            <h3>Evaluating Absolute vs. Relative Abundance in Metagenomic Analysis</h3>
-            <p class="project-date">Sep. 2025 – Mar. 2026</p>
-            <ul>
-              <li>Performed differential abundance analyses to identify taxonomic shifts in samples and inform downstream feature selection.</li>
-              <li>Evaluated abundance representations' effectiveness in clinical metadata models, using SHAP for interpretability and robustness.</li>
-              <li>Developed gradient-boosting models to predict microbial load and reconstruct absolute abundances, applying CLR and log transformations with bias correction to address compositionality and heavy-tailed read counts, achieving test R&sup2; = 0.638.</li>
-              <li>Compared predicted and true tables with Bray-Curtis (Mantel r &asymp; 0.74, p &lt; 0.001) and visualized alignment via Procrustes analysis.</li>
-            </ul>
-            <div class="project-links">
-              <a href="https://github.com/mwdai049/Microbial-Abundances-Predictions-on-EHR-and-Transformability" title="Repo Link">Source code &rarr;</a>
-            </div>
-          </div>
         </div>
       </article>
+      <div class="project-modal" aria-hidden="true">
+        <div class="project-modal-panel" role="dialog" aria-modal="true" aria-label="Evaluating Absolute vs. Relative Abundance in Metagenomic Analysis details">
+          <button type="button" class="project-modal-close" aria-label="Close">&times;</button>
+          <div class="project-thumb project-modal-thumb">
+            <img src="assets/images/capstone_visualization.png" alt="Evaluating Absolute vs. Relative Abundance in Metagenomic Analysis">
+          </div>
+          <h3>Evaluating Absolute vs. Relative Abundance in Metagenomic Analysis</h3>
+          <p class="project-date">Sep. 2025 – Mar. 2026</p>
+          <ul>
+            <li>Performed differential abundance analyses to identify taxonomic shifts in samples and inform downstream feature selection.</li>
+            <li>Evaluated abundance representations' effectiveness in clinical metadata models, using SHAP for interpretability and robustness.</li>
+            <li>Developed gradient-boosting models to predict microbial load and reconstruct absolute abundances, applying CLR and log transformations with bias correction to address compositionality and heavy-tailed read counts, achieving test R&sup2; = 0.638.</li>
+            <li>Compared predicted and true tables with Bray-Curtis (Mantel r &asymp; 0.74, p &lt; 0.001) and visualized alignment via Procrustes analysis.</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/mwdai049/Microbial-Abundances-Predictions-on-EHR-and-Transformability" title="Repo Link">Source code &rarr;</a>
+          </div>
+        </div>
+      </div>
       
-      <article class="project-card">
+      <article class="project-card" role="button" tabindex="0" aria-haspopup="dialog" aria-label="View details for Skill Test Platform">
         <div class="project-thumb">
           <img src="assets/images/skill_test_thumbnail.png" alt="Skill Test Platform Thumbnail">
         </div>
@@ -86,30 +82,26 @@
             <li class="tag">CodeMirror</li>
             <li class="tag">Heroku</li>
           </ul>
-          <button type="button" class="project-toggle" aria-haspopup="dialog">
-            <span class="project-toggle-label">Read more</span>
-            <span class="project-toggle-icon" aria-hidden="true">&rarr;</span>
-          </button>
-        </div>
-        <div class="project-modal" aria-hidden="true">
-          <div class="project-modal-panel" role="dialog" aria-modal="true" aria-label="Skill Test Platform details">
-            <button type="button" class="project-modal-close" aria-label="Close">&times;</button>
-            <div class="project-thumb project-modal-thumb">
-              <img src="assets/images/skill_test_exercise.png" alt="Skill Test Platform">
-            </div>
-            <h3>Skill Test Platform</h3>
-            <ul>
-              <li>Built a full-stack coding assessment platform with Flask, PostgreSQL, JavaScript, Tailwind CSS, and CodeMirror, supporting live programming exercises for 50+ concurrent students.</li>
-              <li>Integrated the Judge0 execution API to compile and run student-submitted Python code securely in isolated environments with real-time feedback.</li>
-              <li>Developed backend APIs and database models for submissions, test cases, and user management.</li>
-              <li>Optimized deployment on Heroku to support classroom-scale usage while greatly reducing infrastructure costs.</li>
-              <li>Collaborated with instructional staff to design features around actual classroom workflows, improving reliability and usability during programming assessments.</li>
-            </ul>
-          </div>
         </div>
       </article>
+      <div class="project-modal" aria-hidden="true">
+        <div class="project-modal-panel" role="dialog" aria-modal="true" aria-label="Skill Test Platform details">
+          <button type="button" class="project-modal-close" aria-label="Close">&times;</button>
+          <div class="project-thumb project-modal-thumb">
+            <img src="assets/images/skill_test_exercise.png" alt="Skill Test Platform">
+          </div>
+          <h3>Skill Test Platform</h3>
+          <ul>
+            <li>Built a full-stack coding assessment platform with Flask, PostgreSQL, JavaScript, Tailwind CSS, and CodeMirror, supporting live programming exercises for 50+ concurrent students.</li>
+            <li>Integrated the Judge0 execution API to compile and run student-submitted Python code securely in isolated environments with real-time feedback.</li>
+            <li>Developed backend APIs and database models for submissions, test cases, and user management.</li>
+            <li>Optimized deployment on Heroku to support classroom-scale usage while greatly reducing infrastructure costs.</li>
+            <li>Collaborated with instructional staff to design features around actual classroom workflows, improving reliability and usability during programming assessments.</li>
+          </ul>
+        </div>
+      </div>
 
-      <article class="project-card">
+      <article class="project-card" role="button" tabindex="0" aria-haspopup="dialog" aria-label="View details for Medical Necessity Evidence Gap Reviewer">
         <div class="project-thumb">
           <img src="assets/images/med_gap_agent_thumbnail.png" alt="Medical Necessity Evidence Gap Reviewer Thumbnail">
         </div>
@@ -123,31 +115,27 @@
             <li class="tag">LLM Agents</li>
             <li class="tag">Streamlit</li>
           </ul>
-          <button type="button" class="project-toggle" aria-haspopup="dialog">
-            <span class="project-toggle-label">Read more</span>
-            <span class="project-toggle-icon" aria-hidden="true">&rarr;</span>
-          </button>
-        </div>
-        <div class="project-modal" aria-hidden="true">
-          <div class="project-modal-panel" role="dialog" aria-modal="true" aria-label="Medical Necessity Evidence Gap Reviewer details">
-            <button type="button" class="project-modal-close" aria-label="Close">&times;</button>
-            <div class="project-thumb project-modal-thumb">
-              <img src="assets/images/med_gap_agent.png" alt="Medical Necessity Evidence Gap Reviewer">
-            </div>
-            <h3>Medical Necessity Evidence Gap Reviewer</h3>
-            <p class="project-date">Jun. 2026 – Jul. 2026</p>
-            <ul>
-              <li>Built a RAG pipeline in Python to convert unstructured clinical prior-authorization policy text into a machine-evaluable criteria model, using OpenAI embeddings and a ChromaDB vector store with document chunking and rich metadata filtering.</li>
-              <li>Designed a multi-step agentic LLM workflow (policy decomposition &rarr; fact extraction &rarr; gap analysis) with Pydantic-validated outputs and temperature-pinned determinism to provide prior-authorization recommendations, prototyped using Streamlit.</li>
-            </ul>
-            <div class="project-links">
-              <a href="https://github.com/mwdai049/med-gap-agent" title="Repo Link">Source code &rarr;</a>
-            </div>
-          </div>
         </div>
       </article>
+      <div class="project-modal" aria-hidden="true">
+        <div class="project-modal-panel" role="dialog" aria-modal="true" aria-label="Medical Necessity Evidence Gap Reviewer details">
+          <button type="button" class="project-modal-close" aria-label="Close">&times;</button>
+          <div class="project-thumb project-modal-thumb">
+            <img src="assets/images/med_gap_agent.png" alt="Medical Necessity Evidence Gap Reviewer">
+          </div>
+          <h3>Medical Necessity Evidence Gap Reviewer</h3>
+          <p class="project-date">Jun. 2026 – Jul. 2026</p>
+          <ul>
+            <li>Built a RAG pipeline in Python to convert unstructured clinical prior-authorization policy text into a machine-evaluable criteria model, using OpenAI embeddings and a ChromaDB vector store with document chunking and rich metadata filtering.</li>
+            <li>Designed a multi-step agentic LLM workflow (policy decomposition &rarr; fact extraction &rarr; gap analysis) with Pydantic-validated outputs and temperature-pinned determinism to provide prior-authorization recommendations, prototyped using Streamlit.</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/mwdai049/med-gap-agent" title="Repo Link">Source code &rarr;</a>
+          </div>
+        </div>
+      </div>
 
-      <article class="project-card">
+      <article class="project-card" role="button" tabindex="0" aria-haspopup="dialog" aria-label="View details for League of Legends Research Project">
         <div class="project-thumb">
           <img src="assets/images/lol_thumbnail.png" alt="League of Legends Research Project Thumbnail">
         </div>
@@ -160,32 +148,28 @@
             <li class="tag">scikit-learn</li>
             <li class="tag">Plotly</li>
           </ul>
-          <button type="button" class="project-toggle" aria-haspopup="dialog">
-            <span class="project-toggle-label">Read more</span>
-            <span class="project-toggle-icon" aria-hidden="true">&rarr;</span>
-          </button>
-        </div>
-        <div class="project-modal" aria-hidden="true">
-          <div class="project-modal-panel" role="dialog" aria-modal="true" aria-label="League of Legends Research Project details">
-            <button type="button" class="project-modal-close" aria-label="Close">&times;</button>
-            <div class="project-thumb project-modal-thumb">
-              <img src="assets/images/lol_plot.png" alt="League of Legends Plot">
-            </div>
-            <h3>League of Legends Research Project</h3>
-            <p class="project-date">Mar. 2024</p>
-            <ul>
-              <li>Analyzed a League of Legends dataset with 125,904 rows and 131 columns using Pandas, NumPy, scikit-learn, and Plotly.</li>
-              <li>Developed and trained a RandomForestClassifier model, tuning hyperparameters via GridSearchCV, resulting in an 11.31% increase in accuracy over baseline and a final test accuracy of 71.20%.</li>
-              <li>Presented findings via GitHub Pages.</li>
-            </ul>
-
-            <div class="project-links">
-              <a href="https://github.com/mwdai049/League-of-Legends-Result-Predictions" title="Repo Link">Source code &rarr;</a>
-              <a href="https://mwdai049.github.io/League-of-Legends-Result-Predictions/" title="Live Site Link">Live site &rarr;</a>
-            </div>
-          </div>
         </div>
       </article>
+      <div class="project-modal" aria-hidden="true">
+        <div class="project-modal-panel" role="dialog" aria-modal="true" aria-label="League of Legends Research Project details">
+          <button type="button" class="project-modal-close" aria-label="Close">&times;</button>
+          <div class="project-thumb project-modal-thumb">
+            <img src="assets/images/lol_plot.png" alt="League of Legends Plot">
+          </div>
+          <h3>League of Legends Research Project</h3>
+          <p class="project-date">Mar. 2024</p>
+          <ul>
+            <li>Analyzed a League of Legends dataset with 125,904 rows and 131 columns using Pandas, NumPy, scikit-learn, and Plotly.</li>
+            <li>Developed and trained a RandomForestClassifier model, tuning hyperparameters via GridSearchCV, resulting in an 11.31% increase in accuracy over baseline and a final test accuracy of 71.20%.</li>
+            <li>Presented findings via GitHub Pages.</li>
+          </ul>
+
+          <div class="project-links">
+            <a href="https://github.com/mwdai049/League-of-Legends-Result-Predictions" title="Repo Link">Source code &rarr;</a>
+            <a href="https://mwdai049.github.io/League-of-Legends-Result-Predictions/" title="Live Site Link">Live site &rarr;</a>
+          </div>
+        </div>
+      </div>
 
       <!-- TODO: Add more project cards here as you build new things. -->
 

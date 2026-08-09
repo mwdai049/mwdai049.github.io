@@ -29,6 +29,7 @@ html {
 
 body {
   margin: 0;
+  overflow-x: hidden;
   font-family: var(--font-body);
   background: var(--color-bg);
   color: var(--color-text);
@@ -147,8 +148,14 @@ h1, h2, h3 {
   gap: 40px;
 }
 
-.hero-photo {
+/* Wraps .hero-photo so a decorative cat can peek over its edge without
+   being clipped by the photo's own circular overflow: hidden. */
+.hero-photo-frame {
+  position: relative;
   flex: 0 0 auto;
+}
+
+.hero-photo {
   width: 180px;
   height: 180px;
   border-radius: 50%;
@@ -236,6 +243,7 @@ section {
 }
 
 .section-header {
+  position: relative;
   max-width: var(--max-width);
   margin: 0 auto 28px;
 }
@@ -256,6 +264,7 @@ section {
 }
 
 .section-alt {
+  position: relative;
   background: var(--color-surface);
   border-top: 1px solid var(--color-border);
   border-bottom: 1px solid var(--color-border);
@@ -372,6 +381,23 @@ section {
   box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+/* The whole card is clickable (opens the details modal) — hovering/focusing
+   it gives a light highlight, a slight lift + scale, and the pointer cursor
+   above already hints that it's interactive, instead of a separate button. */
+.project-card:hover,
+.project-card:focus-visible {
+  transform: translateY(-4px) scale(1.015);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-accent);
+}
+
+.project-card:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
 }
 
 .project-thumb {
@@ -453,37 +479,6 @@ section {
   margin: 0;
   color: var(--color-text-muted);
   font-size: 0.95rem;
-}
-
-/* "Read more" button ---------------------------------------------------- */
-
-.project-toggle {
-  align-self: flex-start;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin-top: 2px;
-  padding: 0;
-  border: none;
-  background: none;
-  color: var(--color-accent-dark);
-  font-family: inherit;
-  font-weight: 600;
-  font-size: 0.9rem;
-  cursor: pointer;
-}
-
-.project-toggle:hover {
-  text-decoration: underline;
-}
-
-.project-toggle-icon {
-  display: inline-block;
-  transition: transform 0.2s ease;
-}
-
-.project-toggle:hover .project-toggle-icon {
-  transform: translateX(3px);
 }
 
 /* Project detail modal — pops out over the grid, closed with the × button,
@@ -702,6 +697,88 @@ body.modal-open {
   border-radius: 8px;
   padding: 2px 8px;
   font-size: 0.85em;
+}
+
+/* ---------------- Decorative cat photos (Pickles!) ----------------
+   Fun personal touches — Pickles "peeking" over the top edge of a panel
+   (card, photo frame, section) or "lounging" draped along a line (a
+   timeline rule, a section border). These use transparent-background
+   cutouts so it really looks like she's perched there instead of a
+   floating rectangular sticker.
+
+   Base recipe — add `position: relative;` to whatever she should peek out
+   of/lounge on, then drop this in as a child:
+
+     <img class="decorative-cat" src="assets/images/pickles-....png"
+          alt="" aria-hidden="true">
+
+   `.decorative-cat` handles the shared behavior (absolute position,
+   pointer-events disabled so she never blocks clicks, drop shadow); each
+   placement below is positioned/sized individually since every photo's
+   pose and crop is different. */
+
+.decorative-cat {
+  position: absolute;
+  display: block;
+  height: auto;
+  pointer-events: none;
+  z-index: 5;
+  filter: drop-shadow(0 6px 10px rgba(20, 20, 30, 0.18));
+}
+
+/* Hero: Pickles peeking over the top-right of the profile photo, paw
+   dangling down over the frame (assets/images/pickles_on_fridge.png). */
+.hero-photo-frame .decorative-cat {
+  top: -42px;
+  right: -36px;
+  width: 150px;
+  transform: rotate(-8deg);
+}
+
+/* About Me: Pickles loafing at the bottom edge of the section, right where
+   the "I enjoy taking my cat, Pickles, for walks" line is (loaf pose,
+   assets/images/pickles_loaf.png). */
+#about .decorative-cat {
+  bottom: -34px;
+  right: 12%;
+  width: 130px;
+  transform: rotate(3deg);
+}
+
+/* Education: Pickles draped along the section's bottom border line,
+   stretched out with a paw hanging past the edge
+   (assets/images/pickles_in_bed.png). */
+#education .decorative-cat {
+  bottom: -34px;
+  left: 8%;
+  width: 190px;
+  transform: rotate(-4deg);
+}
+
+/* Experience page: Pickles peeking in from the corner of the header, like
+   she's supervising the work history (assets/images/pickles_in_tub.png). */
+.experience-cat {
+  top: -12px;
+  right: 6%;
+  width: 96px;
+  transform: rotate(7deg);
+}
+
+/* Contact page: Pickles peeking over the page header — a playful hello
+   alongside "reach out" (assets/images/pickles_in_car.png). */
+.contact-cat {
+  top: -34px;
+  right: 4%;
+  width: 110px;
+  transform: rotate(10deg);
+}
+
+/* On narrow screens there isn't room for these to peek out without
+   overlapping text, so they take a back seat and hide below ~600px. */
+@media (max-width: 600px) {
+  .decorative-cat {
+    display: none;
+  }
 }
 
 /* ---------------- Responsive ---------------- */

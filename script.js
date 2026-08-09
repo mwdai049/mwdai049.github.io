@@ -60,10 +60,11 @@ function setupContactForm() {
 }
 
 /**
- * Wires up the "Read more" buttons on project cards so each one pops open
- * a modal with the full write-up, instead of linking out to a separate
- * page or growing the grid item itself. Closed via the × button, clicking
- * outside the panel, or pressing Escape.
+ * Wires up project cards so clicking (or pressing Enter/Space on) the card
+ * itself pops open a modal with the full write-up — the card's hover/focus
+ * highlight, cursor, and slight lift are the only cue that it's clickable,
+ * instead of a separate "Read more" button. Closed via the × button,
+ * clicking outside the panel, or pressing Escape.
  */
 function setupProjectModals() {
   const modals = document.querySelectorAll(".project-modal");
@@ -82,11 +83,19 @@ function setupProjectModals() {
     document.body.classList.add("modal-open");
   }
 
-  document.querySelectorAll(".project-toggle").forEach((button) => {
-    button.addEventListener("click", () => {
-      const card = button.closest(".project-card");
-      const modal = card && card.querySelector(".project-modal");
-      if (modal) {
+  document.querySelectorAll(".project-card").forEach((card) => {
+    // The modal is a sibling (not a descendant) of the card on purpose: if it
+    // lived inside .project-card, the card's hover/focus `transform` would
+    // make it the containing block for the modal's `position: fixed`,
+    // trapping the "full-screen" overlay inside the card's own box instead.
+    const modal = card.nextElementSibling;
+    if (!modal || !modal.classList.contains("project-modal")) return;
+
+    card.addEventListener("click", () => openModal(modal));
+
+    card.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
         openModal(modal);
       }
     });
