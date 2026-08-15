@@ -54,10 +54,9 @@
           <h3>Evaluating Absolute vs. Relative Abundance in Metagenomic Analysis</h3>
           <p class="project-date">Sep. 2025 – Mar. 2026</p>
           <ul>
-            <li>Performed differential abundance analyses to identify taxonomic shifts in samples and inform downstream feature selection.</li>
-            <li>Evaluated abundance representations' effectiveness in clinical metadata models, using SHAP for interpretability and robustness.</li>
-            <li>Developed gradient-boosting models to predict microbial load and reconstruct absolute abundances, applying CLR and log transformations with bias correction to address compositionality and heavy-tailed read counts, achieving test R&sup2; = 0.638.</li>
-            <li>Compared predicted and true tables with Bray-Curtis (Mantel r &asymp; 0.74, p &lt; 0.001) and visualized alignment via Procrustes analysis.</li>
+            <li>Developed ML methods to predict microbial load and reconstruct absolute abundances from compositional sequencing data, engineering features and comparing XGBoost, random forest, and neural network performance, achieving test R2=0.638.</li>
+            <li>Designed a downstream validation framework using Bray-Curtis dissimilarity, PCoA, and Procrustes analysis to evaluate preservation of microbial community structure in the reconstructed abundances, yielding a Mantel r≈0.74 (p<0.001).</li>
+            <li>Reconstructed absolute abundances achieved similar prediction performance on metadata variables as original abundances.</li>
           </ul>
           <div class="project-links">
             <a href="https://katelyn-zhao.github.io/Relative-Absolute-Microbial-Abundances/" title="Website Link">Website &rarr;</a>
@@ -171,9 +170,6 @@
           </div>
         </div>
       </div>
-
-      <!-- TODO: Add more project cards here as you build new things. -->
-
     </div>
   </section>
 
