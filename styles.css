@@ -215,6 +215,13 @@ h1, h2, h3 {
   transform: translateY(-1px);
 }
 
+.btn .icon-svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
 .btn-primary {
   background: var(--color-accent);
   color: #fff;
